@@ -1,0 +1,13 @@
+.rangt-inntak {
+    -fx-border-color: red;
+    -fx-border-width: 2;
+}
+
+.label {
+    -fx-font-size: 14px;
+}
+
+#villaLabel {
+    -fx-text-fill: red;
+    -fx-font-weight: bold;
+}
